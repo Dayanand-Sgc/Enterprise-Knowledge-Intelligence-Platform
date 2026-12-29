@@ -1,0 +1,6 @@
+{
+  "name": "VaultIQ",
+  "description": "Permission-aware enterprise knowledge intelligence platform with hybrid semantic search, grounded Gemini RAG citations, RBAC enforcement, audit logs, and security evaluation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
